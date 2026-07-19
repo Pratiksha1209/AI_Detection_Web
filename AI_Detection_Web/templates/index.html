@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Detection System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="navbar">
+    <a href="/">Home</a>
+    <a href="/color">Color Detection</a>
+    <a href="/object">Object Detection</a>
+    <a href="/qr">QR Detection</a>
+</div>
+
+<div class="header">
+
+    <img src="{{ url_for('static', filename='images/logo.png') }}" alt="Logo">
+
+    <h1>AI Detection System</h1>
+
+    <p>Color Detection • Object Detection • QR Scanner</p>
+
+</div>
+
+<div class="card-container">
+
+    <div class="card">
+        <h2>🎨 Color Detection</h2>
+        <p>Detect Red, Green, Blue and other colors.</p>
+        <a href="/color">
+            <button>Open</button>
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>📦 Object Detection</h2>
+        <p>Detect trained objects using AI.</p>
+        <a href="/object">
+            <button>Open</button>
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>📱 QR Detection</h2>
+        <p>Scan and decode QR codes instantly.</p>
+        <a href="/qr">
+            <button>Open</button>
+        </a>
+    </div>
+    <h2>📷 Live Camera Feed</h2>
+
+<div class="camera-container">
+    <img src="{{ url_for('video') }}" width="700">
+</div>
+
+</div>
+
+</body>
+</html>
